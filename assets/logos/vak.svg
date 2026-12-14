@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 200" fill="#489e78">
+  <path d="M6 76Q-15 145 47 179V35L36 50v103Q13 130 17 70ZM53 182V27L74 0l21 27v155l-13 4v-77H66v77ZM66 91h16V36L74 24 66 36ZM102 179V35l12 15v40q18-12 11-47 32 46-2 60 21 12 12 51-3-32-21-37v52Z" fill-rule="evenodd"/>
+  <circle cx="144" cy="108" r="7"/>
+  <g font-family="Arial,sans-serif" font-weight="900" font-size="49" letter-spacing="2" stroke="#489e78" stroke-width="2">
+    <text x="184" y="54" textLength="306" lengthAdjust="spacingAndGlyphs">EMBODIED</text>
+    <text x="184" y="111">SYSTEM</text><text x="184" y="168">LAB</text>
+  </g>
+</svg>

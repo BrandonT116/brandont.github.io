@@ -120,20 +120,66 @@ main.case > .eyebrow { margin: 0 0 24px; }
 .bio p { max-width: 62ch; }
 .bio .portrait { float: right; width: min(36%, 460px); margin: 0 0 36px 6%; }
 #experience {
-  display: grid;
-  grid-template-columns: 38% 1fr;
-  align-items: start;
+  color: var(--ink);
+
   padding: var(--space) max(4%, (100% - 1480px)/2);
   --ink: #fff;
   background: color-mix(in srgb, var(--surface), var(--accent) var(--pink, 0%));
 }
 #experience.light { --ink: #100b13; --rule: 1px solid #392d4155; }
 #experience a { color: inherit; }
-#experience h2 { position: sticky; top: 76px; }
-.role { border-top: var(--rule); padding: 32px 0 var(--space); }
-.role h3 + p { font-style: italic; }
-.role p { color: var(--ink); }
-.role li { color: var(--ink); }
+#experience h2 { margin-bottom: 48px; }
+.timeline {
+  --offset: clamp(18px, 3vw, 52px);
+  margin-left: 8px;
+  border-left: 2px solid;
+  padding-left: var(--offset);
+}
+.employer {
+  --pad: clamp(16px, 3vw, 40px);
+  padding: var(--pad);
+  border-radius: 22px;
+  background: #fff3fa18;
+  box-shadow: 0 6px 24px #261e2d20;
+}
+.employer + .employer { margin-top: 40px; }
+.organization, .role {
+  display: grid;
+  grid-template-columns: 20% minmax(0,1fr);
+  gap: var(--pad);
+  align-items: center;
+}
+.organization .zoom { padding: 12px; background: white; border-radius: 12px; }
+.organization img { height: clamp(52px, 7vw, 96px); object-fit: contain; }
+.role {
+  position: relative;
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid color-mix(in srgb, currentColor 28%, transparent);
+}
+.role::before {
+  content: "";
+  position: absolute;
+  left: calc(-1 * (var(--offset) + var(--pad)) - 1px);
+  top: 44px;
+  transform: translate(-50%, -50%);
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.role > div { grid-column: 2; }
+.role h4 { margin: 0; font-size: clamp(23px, 2vw, 34px); line-height: 1.15; font-style: italic; }
+#experience p { font-style: italic; margin-top: 6px; color: inherit; }
+#experience li { color: inherit; margin-top: 8px; }
+.role img { border-radius: 12px; }
+@media (max-width: 760px) {
+  .organization, .role { display: block; }
+  .organization .zoom { max-width: 170px; margin-bottom: 20px; }
+  .role .zoom { max-width: 260px; margin-bottom: 20px; }
+  .role { font-size: 17px; }
+  .organization h3 { font-size: clamp(24px, 6vw, 32px); }
+}
 ul { padding-left: 1.2em; }
 .gallery { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,360px),1fr)); gap: 32px; margin: 64px 0; }
 figure:last-child:nth-child(odd) { grid-column: 1/-1; }
