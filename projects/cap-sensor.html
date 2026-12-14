@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Capacitive Sensor Grid | Brandon Tendilla</title>
-  <link rel="stylesheet" href="../assets/css/style.css?v=3">
+  <link rel="stylesheet" href="../assets/css/style.css?v=4">
 </head>
 <body>
   <header>
@@ -21,12 +21,26 @@
   </header>
   <main>
     <h1>Capacitive Sensor Grid</h1>
-    <p>An 8 × 8 capacitive grid uses an FDC2214 and ESP32 with time-sequenced multiplexing. A Python backend plots time series and generates heatmaps.</p>
+    <p>At the VAK Embodied Systems Lab, I built a system that shows where someone presses on an 8 × 8 knitted array. I wrote a Python script to turn changes in capacitance into a live pressure map.</p>
     <ul>
-      <li>64-channel row and column scanning</li>
-      <li>Automatic frequency conversion</li>
-      <li>Real-time data streaming</li>
+      <li>I evaluated capacitance converters and analog multiplexers to reduce interference between channels.</li>
+      <li>I designed my first flexible circuit in KiCad and laid out the mainboard in Altium to limit capacitive coupling.</li>
+      <li>We validated the system and used it in a UIST poster submission.</li>
     </ul>
+    <div class="gallery">
+      <figure>
+        <a href="../assets/portfolio/42.webp"><img src="../assets/portfolio/42.webp" alt="Knitted sensor structure and pressure map"></a>
+        <figcaption>Knitted sensor structure and pressure map</figcaption>
+      </figure>
+      <figure>
+        <a href="../assets/portfolio/41.webp"><img src="../assets/portfolio/41.webp" alt="Pressure sensing mainboard"></a>
+        <figcaption>Pressure sensing mainboard</figcaption>
+      </figure>
+      <figure>
+        <a href="../assets/portfolio/40.webp"><img src="../assets/portfolio/40.webp" alt="Flexible circuit connecting the knitted array to the mainboard"></a>
+        <figcaption>Flexible circuit connecting the knitted array to the mainboard</figcaption>
+      </figure>
+    </div>
     <p><a href="../projects.html">Back to portfolio</a></p>
   </main>
 </body>

@@ -1,5 +1,14 @@
+@font-face {
+  font-family: Pixelify;
+  src: url("../fonts/files/pixelify-sans-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
 * { box-sizing: border-box; }
 :root {
+  --surface: #e8eef6;
+  --raised: 7px 7px 15px #bdc9da, -7px -7px 15px #fff;
+  --inset: inset 4px 4px 9px #bfccde, inset -4px -4px 9px white;
   --ink: #131e32;
   --blue: #2455d6;
   --line: #dfe4ec;
@@ -12,7 +21,7 @@ body {
   overflow-wrap: anywhere;
 }
 a { color: var(--blue); text-underline-offset: 4px; }
-header { border-bottom: 1px solid var(--line); }
+header { box-shadow: 0 4px 16px #aab9cf55; }
 .bar, .wide { width: var(--width); margin: auto; }
 .bar {
   display: grid;
@@ -54,7 +63,7 @@ p, li { margin-top: 16px; color: #4b596e; }
   text-transform: uppercase;
   margin: 0 0 16px;
 }
-.hero h1 { font-size: clamp(36px, 9vw, 104px); line-height: 1; letter-spacing: -.065em; }
+.hero h1 { font-size: clamp(36px, 9vw, 104px); line-height: 1; letter-spacing: -.04em; }
 .hero p:not(.eyebrow) { margin-top: 24px; font-size: clamp(16px, 2vw, 20px); line-height: 32px; }
 .actions { margin-top: 32px; gap: 12px; }
 .actions a:first-child { background: var(--blue); border-color: transparent; color: white; }
@@ -71,29 +80,65 @@ select { margin-left: 8px; color: inherit; }
 .grid {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
-  gap: 16px;
+  gap: 32px;
 }
 article {
   position: relative;
   grid-column: span 4;
-  background: #f5f6fa;
+  background: var(--surface);
   border-radius: 16px;
   overflow: hidden;
-  padding: 0 24px 24px;
+  padding: 20px;
   display: flex;
   flex-direction: column;
 }
-article:first-child { grid-column: span 7; background: #eaf1ff; }
-article:nth-child(2) { grid-column: span 5; background: #e3f5ef; }
-article:nth-child(3) { background: #fff0e6; }
-article:nth-child(5) { background: #f1ecff; }
-article img { width: 100%; height: 232px; padding-block: 16px; object-fit: contain; }
+article:first-child { grid-column: span 7; }
+article:nth-child(2) { grid-column: span 5; }
+article img { width: 100%; height: 232px; padding: 12px; margin-bottom: 24px; object-fit: contain; }
 article h2 { font-size: 24px; line-height: 32px; letter-spacing: -.03em; }
 article a::after { content: ""; position: absolute; inset: 0; background: url("../art/arrow.svg") right 20px top 20px / 18px no-repeat; }
 article p { margin: 8px 0 24px; }
 article p:last-child { margin: auto 0 0; color: #39465e; letter-spacing: .04em; }
 :where(main:has(option:not([value="all"]):checked)) .grid article { grid-column: span 4; }
 
+body { background: var(--surface); }
+h1, h2, h3, .bar a, .actions a, .heading a, .eyebrow, select {
+  font-family: Pixelify, monospace;
+  font-weight: 600;
+  letter-spacing: normal;
+}
+.brand { font-size: 32px; }
+nav a { font-size: 18px; }
+.resume, .actions a, select, article, figure, .portrait {
+  background: var(--surface);
+  border: none;
+  box-shadow: var(--raised);
+}
+.actions a, select, .resume { font-size: 18px; }
+article img, figure img, .actions a:active, .resume:active, select:focus {
+  border-radius: 12px;
+  box-shadow: var(--inset);
+}
+article a::after { background-position: right 24px bottom 24px; }
+article p:last-child { padding-right: 24px; }
+article:hover { box-shadow: 4px 4px 10px #b7c4d7, -4px -4px 10px white; }
+.portrait {
+  float: right;
+  width: min(32%, 192px);
+  margin: 0 0 24px 24px;
+  border-radius: 24px;
+  padding: 8px;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 24px;
+  margin: 32px 0;
+}
+figure { margin: 0; padding: 16px; border-radius: 16px; }
+figure:last-child:nth-child(odd) { grid-column: 1 / -1; }
+figure img { width: 100%; height: 280px; object-fit: contain; padding: 12px; }
+figcaption { margin-top: 8px; font-size: 14px; }
 @media (max-width: 900px) {
   .grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
   .grid article:nth-child(n) { grid-column: auto; }
@@ -103,7 +148,8 @@ article p:last-child { margin: auto 0 0; color: #39465e; letter-spacing: .04em; 
   .brand { font-size: 20px; }
   nav { gap: 2vw; }
   nav a, .resume { font-size: clamp(11px, 3vw, 14px); }
-  .resume { padding: 0; border: none; }
+  .resume { padding: 4px; box-shadow: none; }
+  .actions a { font-size: 15px; }
   main { padding-block: 40px; }
   .hero { padding-block: 16px 56px; }
   .hero p:not(.eyebrow) { line-height: 24px; }
