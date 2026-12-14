@@ -341,7 +341,17 @@ html { scroll-padding-top: 64px; }
   color: var(--accent);
   background: transparent;
 }
-.star svg { width: 24px; }
+.star svg { width: 24px; height: 24px; }
+.compact .bar .star {
+  position: sticky;
+  left: 0;
+  padding: 0;
+  background: var(--surface);
+}
+.compact .bar .star:hover, .bar .star[aria-current] {
+  background: var(--accent);
+  color: var(--surface);
+}
 .star:hover svg, .star:focus-visible svg { transform: rotate(45deg); }
 .journal section { padding-block: var(--space); border-top: var(--rule); }
 .journal h2 { color: var(--accent); margin-bottom: 24px; }
