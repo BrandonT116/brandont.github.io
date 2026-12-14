@@ -11,6 +11,13 @@
   font-display: swap;
 }
 * { box-sizing: border-box; }
+@font-face {
+  font-family: Newsreader;
+  src: url("../fonts/files/newsreader-latin-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
 :root {
   --surface: #392d41;
   --ink: #fff3fa;
@@ -56,8 +63,9 @@ p,li { color: #e2d3e8; }
 .bar a:hover, .filters label:hover span, .intro a:hover { background: var(--ink); color: var(--surface); }
 .bar [aria-current], .filters input:checked + span, .intro a { background: var(--accent); color: var(--surface); }
 .wide { padding-bottom: var(--space); }
-.wide > h1 { margin: 48px 0; }
-.hero h1 { font-size: clamp(36px, 10vw, 164px); margin-block: 1.5vw 2vw; text-align: center; line-height: 1; letter-spacing: -.055em; }
+main { padding-top: clamp(24px, 3vw, 48px); }
+.wide > h1 { margin-bottom: 48px; }
+.hero h1 { font-size: clamp(36px, 10vw, 164px); margin-bottom: 2vw; text-align: center; line-height: 1; letter-spacing: -.055em; }
 .feature {
   display: block;
   position: relative;
@@ -103,10 +111,11 @@ article h2 a:hover, footer a:hover { color: var(--accent); }
 article span { color: #d7b4ea; }
 article p:not(.eyebrow) { margin-top: 12px; max-width: 54ch; }
 .hero ~ .grid article span, .hero ~ .grid article p:not(.eyebrow,:last-child) { display: none; }
-main:not(.wide,.about,.case) { width: min(92%, 960px); margin: var(--space) auto; }
+main:not(.wide,.about,.case) { width: min(92%, 960px); margin: 0 auto var(--space); }
 main:not(.wide) :is(p,li) { margin-top: 16px; }
-main:not(.wide) h1 { margin-block: 24px; }
-.bio { padding-block: var(--space); display: flow-root; }
+main:not(.wide) h1 { margin-bottom: 24px; }
+main.case > .eyebrow { margin: 0 0 24px; }
+.bio { padding-bottom: var(--space); display: flow-root; }
 .bio h2 { margin: 56px 0 24px; }
 .bio p { max-width: 62ch; }
 .bio .portrait { float: right; width: min(36%, 460px); margin: 0 0 36px 6%; }
@@ -122,6 +131,7 @@ main:not(.wide) h1 { margin-block: 24px; }
 #experience a { color: inherit; }
 #experience h2 { position: sticky; top: 76px; }
 .role { border-top: var(--rule); padding: 32px 0 var(--space); }
+.role h3 + p { font-style: italic; }
 .role p { color: var(--ink); }
 .role li { color: var(--ink); }
 ul { padding-left: 1.2em; }
@@ -129,7 +139,7 @@ ul { padding-left: 1.2em; }
 figure:last-child:nth-child(odd) { grid-column: 1/-1; }
 figure img { height: 360px; object-fit: contain; background: #4c3d55; }
 figcaption { margin-top: 12px; }
-.case { background: var(--panel); color: var(--surface); text-align: center; padding: var(--space) 3%; }
+.case { background: var(--panel); color: var(--surface); text-align: center; padding-inline: 3%; padding-bottom: var(--space); }
 .case :is(p, li, a) { color: inherit; }
 .case h1 { font-size: clamp(44px,8vw,144px); }
 .case > figure { margin: 48px auto 0; }
