@@ -1,13 +1,12 @@
-const menu = document.querySelector('.bar details');
-document.addEventListener('click', event => {
-  if (!menu.contains(event.target)) menu.open = false;
-});
-menu.addEventListener('keydown', event => {
-  if (event.key === 'Escape') {
-    menu.open = false;
-    menu.querySelector('summary').focus();
-  }
-});
-menu.addEventListener('focusout', event => {
-  if (event.relatedTarget && !menu.contains(event.relatedTarget)) menu.open = false;
-});
+const compact = document.createElement('div');
+compact.className = 'compact';
+compact.hidden = true;
+const bar = document.querySelector('header .bar').cloneNode(true);
+bar.querySelector('span').textContent = 'Brandon Tendilla';
+compact.append(bar);
+document.body.append(compact);
+
+const marker = document.querySelector('.hero h1') || document.querySelector('header');
+new IntersectionObserver(([entry]) => {
+  compact.hidden = entry.boundingClientRect.bottom > 0;
+}, { threshold: 0 }).observe(marker);
