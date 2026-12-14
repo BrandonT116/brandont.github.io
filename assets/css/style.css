@@ -73,7 +73,7 @@ main { padding-top: clamp(24px, 3vw, 48px); }
   border-radius: 1.6vw;
   overflow: hidden;
 }
-.feature img { aspect-ratio: 2; object-fit: contain; background: #4c3d55; }
+.feature img { aspect-ratio: 2; object-fit: contain; background: var(--panel); }
 
 .controls:not([hidden]) { display: flex; gap: 8px; position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); }
 .controls button { font: inherit; border: none; border-radius: 50%; width: 44px; height: 44px; background: var(--surface); color: var(--ink); cursor: pointer; }
@@ -95,10 +95,10 @@ main { padding-top: clamp(24px, 3vw, 48px); }
 .filters input:focus-visible + span { outline: 2px solid var(--ink); outline-offset: 3px; }
 .grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: var(--space) 1.5vw; }
 article { position: relative; text-align: center; }
-.lavender { --panel: #d7b4ea; }
-.blush { --panel: #f5afca; }
-.lilac { --panel: #c7c1eb; }
-.rose { --panel: #f2c3bc; }
+.lavender { --panel: #473759; }
+.blush { --panel: #573248; }
+.lilac { --panel: #363454; }
+.rose { --panel: #59343f; }
 .landscape { grid-column: span 2; }
 .landscape img { aspect-ratio: auto; }
 .grid article img { height: 30.53vw; background: var(--panel); padding: 1.5vw; }
@@ -181,15 +181,11 @@ ul { padding-left: 1.2em; }
 figure:last-child:nth-child(odd) { grid-column: 1/-1; }
 figure img { height: 360px; object-fit: contain; background: #4c3d55; }
 figcaption { margin-top: 12px; }
-.case.lavender { --panel: #473759; }
-.case.blush { --panel: #573248; }
-.case.lilac { --panel: #363454; }
-.case.rose { --panel: #59343f; }
 .case { background: var(--panel); color: var(--ink); text-align: center; padding-inline: 3%; padding-bottom: var(--space); }
 .case :is(p, li, a) { color: inherit; }
 .case h1 { font-size: clamp(44px,8vw,144px); }
 .case > figure { margin: 48px auto 0; }
-.case img { border-radius: 24px; background: #fff3fa14; padding: 2vw; }
+.case img { border-radius: 24px; background: var(--panel); padding: 2vw; }
 .case > figure img { height: clamp(300px,54vw,780px); }
 .story { max-width: 62ch; margin: var(--space) auto; font-size: clamp(20px,1.6vw,28px); }
 .story ul { padding: 0; list-style: none; }
