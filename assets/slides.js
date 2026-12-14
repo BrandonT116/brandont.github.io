@@ -1,5 +1,5 @@
 const carousel = document.querySelector('.feature');
-const slides = carousel.querySelectorAll('.zoom');
+const slides = carousel.querySelectorAll('.slide');
 const [previous, toggle, next] = carousel.querySelectorAll('.controls button');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 let current = 0;

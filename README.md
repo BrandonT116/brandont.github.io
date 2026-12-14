@@ -10,7 +10,7 @@ Store project photos in `assets/portfolio/` and organization logos in
 
 | Location | File | Behavior |
 | --- | --- | --- |
-| Slideshow and recent work | `index.html` | Enlarges the image |
+| Slideshow and recent work | `index.html` | Opens the linked project |
 | Portfolio thumbnails | `projects.html` | Opens the project linked by the title |
 | Portrait, logos and timeline | `about.html` | Enlarges the image |
 | Project galleries | `projects/*.html` | Enlarges the image |
