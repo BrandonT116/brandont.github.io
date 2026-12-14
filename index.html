@@ -4,39 +4,45 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Brandon Tendilla</title>
-  <link rel="stylesheet" href="assets/css/style.css?v=6">
+  <link rel="stylesheet" href="assets/css/style.css?v=7">
 </head>
 <body id="top">
   <header>
-    <div class="bar">
-      <a class="brand" href="index.html" aria-label="Brandon Tendilla home">BT<span>.</span></a>
-      <nav aria-label="Main">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="about.html">About</a>
-        <a href="projects.html">Portfolio</a>
-        <a href="contact.html">Contact</a>
-      </nav>
+    <nav class="bar" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="projects.html">Portfolio</a>
+      <a href="about.html">About</a>
+      <span>Electrical Engineering · Northwestern University ’28</span>
+      <a href="about.html#experience">Experience</a>
       <a class="resume" href="assets/resume/BrandonTendilla.pdf" title="Resume (PDF)">Resume</a>
-    </div>
+      <a href="contact.html">Contact</a>
+    </nav>
   </header>
   <main class="wide">
     <section class="hero">
       <h1>Brandon Tendilla</h1>
-      <div class="intro">
-        <p class="eyebrow">Electrical Engineering<br>Northwestern University · 2028</p>
-        <p>I design power electronics, circuit boards, and the firmware that runs on them.</p>
-        <a href="about.html">About me →</a>
-      </div>
       <a class="feature" href="projects/low-voltage-lead.html">
         <img src="assets/portfolio/31.webp" alt="Northwestern Formula Racing control board designed by the low-voltage team">
         <span>Northwestern Formula Racing ↗</span>
       </a>
+      <div class="intro">
+        <p>I design power electronics, circuit boards, and the firmware that runs on them.</p>
+        <a href="projects.html">View all work →</a>
+      </div>
     </section>
-    <div class="heading">
-      <h2>Selected projects</h2>
-      <a href="projects.html">All projects →</a>
+    <div class="filters" role="group" aria-label="Filter by skill">
+      <strong>Recent work</strong>
+      <label><input type="radio" name="skill" value="all" checked><span>All</span></label>
+      <label><input type="radio" name="skill" value="pcb"><span>PCB design</span></label>
+      <label><input type="radio" name="skill" value="can"><span>CAN</span></label>
+      <label><input type="radio" name="skill" value="cpp"><span>C++</span></label>
+      <label><input type="radio" name="skill" value="simulation"><span>Simulation</span></label>
+      <label><input type="radio" name="skill" value="wiring"><span>Wiring</span></label>
+      <label><input type="radio" name="skill" value="cad"><span>CAD</span></label>
+      <label><input type="radio" name="skill" value="python"><span>Python</span></label>
     </div>
     <div class="grid">
+
       <article data-skills="wiring simulation">
         <img src="assets/portfolio/30.webp" alt="">
         <p class="eyebrow">Northwestern Formula Racing</p>
@@ -53,6 +59,24 @@
         <span>February 2025 – June 2026</span>
         <p>I designed a flexible circuit and mainboard to map pressure on an 8 × 8 knitted sensor array.</p>
         <p>PCB design · Python</p>
+      </article>
+
+      <article data-skills="pcb can cpp">
+        <img src="assets/portfolio/53.webp" alt="">
+        <p class="eyebrow">Northwestern Formula Racing</p>
+        <h2><a href="projects/power-distribution.html">Low Voltage Engineer</a></h2>
+        <span>July 2025 – June 2026</span>
+        <p>I built and tested a power distribution module for fast fusing, voltage regulation, and cooling control.</p>
+        <p>PCB design · CAN · C++</p>
+      </article>
+
+      <article data-skills="cad can wiring">
+        <img src="assets/portfolio/61.webp" alt="">
+        <p class="eyebrow">Northwestern Formula Racing</p>
+        <h2><a href="projects/dashboard-harness.html">Power Distribution Engineer</a></h2>
+        <span>September 2024 – June 2025</span>
+        <p>I mapped the dashboard harness in RapidHarness and wrote CAN firmware for the second power distribution board.</p>
+        <p>CAD · CAN · Wiring</p>
       </article>
     </div>
   </main>
