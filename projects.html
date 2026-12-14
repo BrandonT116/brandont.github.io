@@ -1,27 +1,62 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <title>Projects | Brandon Tendilla</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Brandon Tendilla</title>
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="projects.html">Projects</a>
-    <a href="resume.html">Resume</a>
+  <nav aria-label="Main">
+    <a href="index.html">Brandon Tendilla</a>
+    <a href="about.html">About</a>
+    <a href="projects.html" aria-current="page">Portfolio</a>
+    <a href="contact.html">Contact</a>
+    <a href="assets/resume/BrandonTendilla.pdf">Résumé (PDF)</a>
   </nav>
+  <main>
+    <h1>Portfolio</h1>
+    <label for="skill">Filter by skill</label>
+    <select id="skill">
+      <option value="all">All skills</option>
+      <option value="pcb">PCB design</option>
+      <option value="can">CAN</option>
+      <option value="cpp">C++</option>
+      <option value="simulation">Simulation</option>
+      <option value="hv">High voltage</option>
+      <option value="cad">CAD</option>
+      <option value="python">Python</option>
+    </select>
 
-  <h1>My Projects</h1>
-  <p>Add project cards here later.</p>
+    <article data-skills="pcb can cpp">
+      <h2><a href="projects/power-distribution.html">Power Distribution Module</a></h2>
+      <p>A circuit board that regulates power, protects circuits, and controls cooling for a Formula SAE car.</p>
+      <p>Skills: PCB design, CAN, C++</p>
+    </article>
 
-  <div class="projects">
-    <!-- Example placeholder card -->
-    <div class="project-card">
-      <h2>Project Name</h2>
-      <p>Short description goes here.</p>
-      <a href="#">Details</a>
-      <a href="#">GitHub</a>
-    </div>
-  </div>
+    <article data-skills="pcb can simulation">
+      <h2><a href="projects/battery-management.html">Low Voltage Battery Management System</a></h2>
+      <p>A low-voltage battery pack and monitoring board for a cooling system with 12 fans and a pump.</p>
+      <p>Skills: PCB design, CAN, Simulation</p>
+    </article>
+
+    <article data-skills="hv">
+      <h2><a href="projects/hasel-actuator.html">Knitted HASEL Actuator</a></h2>
+      <p>A soft actuator made from conductive cloth that completed over 190,000 cycles at 6 kV.</p>
+      <p>Skills: High voltage</p>
+    </article>
+
+    <article data-skills="cad can">
+      <h2><a href="projects/dashboard-harness.html">Dashboard Harness and PDM v2</a></h2>
+      <p>Dashboard wiring and firmware for detecting fuse conditions.</p>
+      <p>Skills: CAD, CAN</p>
+    </article>
+
+    <article data-skills="python">
+      <h2><a href="projects/cap-sensor.html">Capacitive Sensor Grid</a></h2>
+      <p>An 8 × 8 sensor array that streams measurements for Python heatmaps.</p>
+      <p>Skills: Python</p>
+    </article>
+  </main>
 </body>
 </html>
