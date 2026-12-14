@@ -2,10 +2,12 @@ const experience = document.querySelector('#experience');
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 
 function updateGradient() {
-  const { top, height } = experience.getBoundingClientRect();
-  const progress = (innerHeight * 0.65 - top) / Math.max(1, height - innerHeight * 0.25);
-  const position = Math.min(1, Math.max(0, progress));
-  experience.style.backgroundPosition = motion.matches ? '' : 'center ' + position * 100 + '%';
+  const top = experience.getBoundingClientRect().top;
+  // Complete the transition just as the section reaches the viewport top.
+  const fraction = Math.max(0, Math.min(1, 1 - top / (innerHeight * 0.62)));
+  const progress = motion.matches ? 1 : fraction;
+  experience.style.setProperty('--pink', progress * 100 + '%');
+  experience.classList.toggle('light', progress >= 0.53);
 }
 
 motion.addEventListener('change', updateGradient);

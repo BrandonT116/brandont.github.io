@@ -4,15 +4,25 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Brandon Tendilla</title>
-  <link rel="stylesheet" href="assets/css/style.css?v=7">
+  <link rel="stylesheet" href="assets/css/style.css?v=8">
+  <script defer src="assets/navigation.js"></script>
 </head>
 <body id="top">
   <header>
     <nav class="bar" aria-label="Main">
       <a href="index.html" aria-current="page">Home</a>
-      <a href="projects.html">Portfolio</a>
+      <details>
+        <summary>Portfolio</summary>
+        <div class="choices">
+          <a href="projects.html">All projects</a>
+          <a href="projects/low-voltage-lead.html">Low Voltage Lead</a>
+          <a href="projects/cap-sensor.html">Electrical Engineer Intern</a>
+          <a href="projects/power-distribution.html">Low Voltage Engineer</a>
+          <a href="projects/dashboard-harness.html">Power Distribution Engineer</a>
+        </div>
+      </details>
       <a href="about.html">About</a>
-      <span>Electrical Engineering · Northwestern University ’28</span>
+      <span></span>
       <a href="about.html#experience">Experience</a>
       <a class="resume" href="assets/resume/BrandonTendilla.pdf" title="Resume (PDF)">Resume</a>
       <a href="contact.html">Contact</a>
@@ -21,11 +31,29 @@
   <main class="wide">
     <section class="hero">
       <h1>Brandon Tendilla</h1>
-      <a class="feature" href="projects/low-voltage-lead.html">
-        <img src="assets/portfolio/31.webp" alt="Northwestern Formula Racing control board designed by the low-voltage team">
-        <span>Northwestern Formula Racing ↗</span>
-      </a>
+      <div class="feature" role="region" aria-label="Project slideshow">
+        <a href="projects/low-voltage-lead.html"><img src="assets/portfolio/31.webp" alt="Assembled control board"></a>
+        <a href="projects/cap-sensor.html" hidden><img src="assets/portfolio/42.webp" alt="Knitted sensor structure and pressure map"></a>
+        <a href="projects/power-distribution.html" hidden><img src="assets/portfolio/53.webp" alt="Assembled power distribution module"></a>
+        <a href="projects/dashboard-harness.html" hidden><img src="assets/portfolio/61.webp" alt="Dashboard connections in RapidHarness"></a>
+        <a href="projects/low-voltage-lead.html" hidden><img src="assets/portfolio/30.webp" alt="Low-voltage board with dual connectors"></a>
+        <a href="projects/cap-sensor.html" hidden><img src="assets/portfolio/41.webp" alt="Pressure sensing mainboard"></a>
+        <a href="projects/power-distribution.html" hidden><img src="assets/portfolio/50.webp" alt="Board design in Altium"></a>
+        <a href="projects/dashboard-harness.html" hidden><img src="assets/portfolio/60.webp" alt="Power distribution board design"></a>
+        <a href="projects/low-voltage-lead.html" hidden><img src="assets/portfolio/32.webp" alt="Board layout and component placement"></a>
+        <a href="projects/cap-sensor.html" hidden><img src="assets/portfolio/40.webp" alt="Flexible circuit connecting the knitted array to the mainboard"></a>
+        <a href="projects/power-distribution.html" hidden><img src="assets/portfolio/51.webp" alt="Power distribution schematic"></a>
+        <a href="projects/low-voltage-lead.html" hidden><img src="assets/portfolio/20.webp" alt="Vehicle wiring harness diagram"></a>
+        <a href="projects/power-distribution.html" hidden><img src="assets/portfolio/52.webp" alt="PCB routing and copper layers"></a>
+        <div class="controls" hidden>
+          <button aria-label="Previous slide">←</button>
+          <button aria-label="Pause slideshow">Ⅱ</button>
+          <button aria-label="Next slide">→</button>
+        </div>
+      </div>
+      <script src="assets/slides.js"></script>
       <div class="intro">
+        <small>Electrical Engineering · Northwestern University ’28</small>
         <p>I design power electronics, circuit boards, and the firmware that runs on them.</p>
         <a href="projects.html">View all work →</a>
       </div>
@@ -43,8 +71,8 @@
     </div>
     <div class="grid">
 
-      <article data-skills="wiring simulation">
-        <img src="assets/portfolio/30.webp" alt="">
+      <article class="lavender landscape" data-skills="wiring simulation">
+        <img src="assets/portfolio/31.webp" alt="Assembled control board">
         <p class="eyebrow">Northwestern Formula Racing</p>
         <h2><a href="projects/low-voltage-lead.html">Low Voltage Lead</a></h2>
         <span>July 2026 – Present</span>
@@ -52,17 +80,18 @@
         <p>Wiring · Simulation</p>
       </article>
 
-      <article data-skills="pcb python">
-        <img src="assets/portfolio/42.webp" alt="">
+      <article class="blush" data-skills="pcb python">
+        <img src="assets/portfolio/41.webp" alt="Pressure sensing mainboard">
         <p class="eyebrow">VAK Embodied Systems Lab</p>
         <h2><a href="projects/cap-sensor.html">Electrical Engineer Intern</a></h2>
         <span>February 2025 – June 2026</span>
+        <small>Electrical Engineering · Northwestern University ’28</small>
         <p>I designed a flexible circuit and mainboard to map pressure on an 8 × 8 knitted sensor array.</p>
         <p>PCB design · Python</p>
       </article>
 
-      <article data-skills="pcb can cpp">
-        <img src="assets/portfolio/53.webp" alt="">
+      <article class="lilac" data-skills="pcb can cpp">
+        <img src="assets/portfolio/50.webp" alt="Board design in Altium">
         <p class="eyebrow">Northwestern Formula Racing</p>
         <h2><a href="projects/power-distribution.html">Low Voltage Engineer</a></h2>
         <span>July 2025 – June 2026</span>
@@ -70,8 +99,8 @@
         <p>PCB design · CAN · C++</p>
       </article>
 
-      <article data-skills="cad can wiring">
-        <img src="assets/portfolio/61.webp" alt="">
+      <article class="rose landscape" data-skills="cad can wiring">
+        <img src="assets/portfolio/61.webp" alt="Dashboard connections in RapidHarness">
         <p class="eyebrow">Northwestern Formula Racing</p>
         <h2><a href="projects/dashboard-harness.html">Power Distribution Engineer</a></h2>
         <span>September 2024 – June 2025</span>

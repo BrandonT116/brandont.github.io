@@ -4,13 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Low Voltage Engineer | Northwestern Formula Racing | Brandon Tendilla</title>
-  <link rel="stylesheet" href="../assets/css/style.css?v=7">
+  <link rel="stylesheet" href="../assets/css/style.css?v=8">
+  <script defer src="../assets/navigation.js"></script>
 </head>
 <body id="top">
   <header>
     <nav class="bar" aria-label="Main">
       <a href="../index.html">Home</a>
-      <a href="../projects.html" aria-current="location">Portfolio</a>
+      <details>
+        <summary>Portfolio</summary>
+        <div class="choices">
+          <a href="../projects.html">All projects</a>
+          <a href="../projects/low-voltage-lead.html">Low Voltage Lead</a>
+          <a href="../projects/cap-sensor.html">Electrical Engineer Intern</a>
+          <a href="../projects/power-distribution.html">Low Voltage Engineer</a>
+          <a href="../projects/dashboard-harness.html">Power Distribution Engineer</a>
+        </div>
+      </details>
       <a href="../about.html">About</a>
       <span>Electrical Engineering · Northwestern University ’28</span>
       <a href="../about.html#experience">Experience</a>
@@ -18,21 +28,23 @@
       <a href="../contact.html">Contact</a>
     </nav>
   </header>
-  <main>
+  <main class="case lilac">
     <p class="eyebrow">Northwestern Formula Racing</p>
     <h1>Low Voltage Engineer</h1>
     <p>July 2025 – June 2026</p>
+    <figure>
+        <a href="../assets/portfolio/53.webp"><img src="../assets/portfolio/53.webp" alt="Assembled power distribution module"></a>
+        <figcaption>Assembled power distribution module</figcaption>
+      </figure>
+    <div class="story">
     <p>I built my first PCB to distribute power from the Formula SAE car’s low-voltage battery. The board needed to isolate faults quickly while keeping the cooling system under control.</p>
     <ul>
       <li>Researched SEPIC converters, high side switches, and eFuse ICs, then designed the schematic and layout.</li>
       <li>Soldered, debugged, and tested the board with custom firmware, then validated CAN in a full electrical integration.</li>
       <li>Result: fast fusing, power regulation from the LV battery, CAN communication, and PWM cooling control.</li>
     </ul>
+    </div>
     <div class="gallery">
-      <figure>
-        <a href="../assets/portfolio/53.webp"><img src="../assets/portfolio/53.webp" alt="Assembled power distribution module"></a>
-        <figcaption>Assembled power distribution module</figcaption>
-      </figure>
       <figure>
         <a href="../assets/portfolio/50.webp"><img src="../assets/portfolio/50.webp" alt="Board design in Altium"></a>
         <figcaption>Board design in Altium</figcaption>

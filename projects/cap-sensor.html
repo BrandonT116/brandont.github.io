@@ -4,13 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Electrical Engineer Intern | VAK Embodied Systems Lab | Brandon Tendilla</title>
-  <link rel="stylesheet" href="../assets/css/style.css?v=7">
+  <link rel="stylesheet" href="../assets/css/style.css?v=8">
+  <script defer src="../assets/navigation.js"></script>
 </head>
 <body id="top">
   <header>
     <nav class="bar" aria-label="Main">
       <a href="../index.html">Home</a>
-      <a href="../projects.html" aria-current="location">Portfolio</a>
+      <details>
+        <summary>Portfolio</summary>
+        <div class="choices">
+          <a href="../projects.html">All projects</a>
+          <a href="../projects/low-voltage-lead.html">Low Voltage Lead</a>
+          <a href="../projects/cap-sensor.html">Electrical Engineer Intern</a>
+          <a href="../projects/power-distribution.html">Low Voltage Engineer</a>
+          <a href="../projects/dashboard-harness.html">Power Distribution Engineer</a>
+        </div>
+      </details>
       <a href="../about.html">About</a>
       <span>Electrical Engineering · Northwestern University ’28</span>
       <a href="../about.html#experience">Experience</a>
@@ -18,21 +28,23 @@
       <a href="../contact.html">Contact</a>
     </nav>
   </header>
-  <main>
+  <main class="case blush">
     <p class="eyebrow">VAK Embodied Systems Lab</p>
     <h1>Electrical Engineer Intern</h1>
     <p>February 2025 – June 2026</p>
+    <figure>
+        <a href="../assets/portfolio/42.webp"><img src="../assets/portfolio/42.webp" alt="Knitted sensor structure and pressure map"></a>
+        <figcaption>Knitted sensor structure and pressure map</figcaption>
+      </figure>
+    <div class="story">
     <p>At the VAK Embodied Systems Lab, I built a system that shows where someone presses on an 8 × 8 knitted array. I wrote a Python script to turn changes in capacitance into a live pressure map.</p>
     <ul>
       <li>I evaluated capacitance converters and analog multiplexers to reduce interference between channels.</li>
       <li>I designed my first flexible circuit in KiCad and laid out the mainboard in Altium to limit capacitive coupling.</li>
       <li>We validated the system and used it in a UIST poster submission.</li>
     </ul>
+    </div>
     <div class="gallery">
-      <figure>
-        <a href="../assets/portfolio/42.webp"><img src="../assets/portfolio/42.webp" alt="Knitted sensor structure and pressure map"></a>
-        <figcaption>Knitted sensor structure and pressure map</figcaption>
-      </figure>
       <figure>
         <a href="../assets/portfolio/41.webp"><img src="../assets/portfolio/41.webp" alt="Pressure sensing mainboard"></a>
         <figcaption>Pressure sensing mainboard</figcaption>

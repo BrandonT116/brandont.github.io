@@ -4,13 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Portfolio | Brandon Tendilla</title>
-  <link rel="stylesheet" href="assets/css/style.css?v=7">
+  <link rel="stylesheet" href="assets/css/style.css?v=8">
+  <script defer src="assets/navigation.js"></script>
 </head>
 <body id="top">
   <header>
     <nav class="bar" aria-label="Main">
       <a href="index.html">Home</a>
-      <a href="projects.html" aria-current="page">Portfolio</a>
+      <details>
+        <summary>Portfolio</summary>
+        <div class="choices">
+          <a href="projects.html">All projects</a>
+          <a href="projects/low-voltage-lead.html">Low Voltage Lead</a>
+          <a href="projects/cap-sensor.html">Electrical Engineer Intern</a>
+          <a href="projects/power-distribution.html">Low Voltage Engineer</a>
+          <a href="projects/dashboard-harness.html">Power Distribution Engineer</a>
+        </div>
+      </details>
       <a href="about.html">About</a>
       <span>Electrical Engineering · Northwestern University ’28</span>
       <a href="about.html#experience">Experience</a>
@@ -33,8 +43,8 @@
     </div>
     <div class="grid">
 
-      <article data-skills="wiring simulation">
-        <img src="assets/portfolio/31.webp" alt="">
+      <article class="lavender landscape" data-skills="wiring simulation">
+        <img src="assets/portfolio/31.webp" alt="Assembled control board">
         <p class="eyebrow">Northwestern Formula Racing</p>
         <h2><a href="projects/low-voltage-lead.html">Low Voltage Lead</a></h2>
         <span>July 2026 – Present</span>
@@ -42,8 +52,8 @@
         <p>Wiring · Simulation</p>
       </article>
 
-      <article data-skills="pcb python">
-        <img src="assets/portfolio/42.webp" alt="">
+      <article class="blush" data-skills="pcb python">
+        <img src="assets/portfolio/41.webp" alt="Pressure sensing mainboard">
         <p class="eyebrow">VAK Embodied Systems Lab</p>
         <h2><a href="projects/cap-sensor.html">Electrical Engineer Intern</a></h2>
         <span>February 2025 – June 2026</span>
@@ -51,8 +61,8 @@
         <p>PCB design · Python</p>
       </article>
 
-      <article data-skills="pcb can cpp">
-        <img src="assets/portfolio/53.webp" alt="">
+      <article class="lilac" data-skills="pcb can cpp">
+        <img src="assets/portfolio/50.webp" alt="Board design in Altium">
         <p class="eyebrow">Northwestern Formula Racing</p>
         <h2><a href="projects/power-distribution.html">Low Voltage Engineer</a></h2>
         <span>July 2025 – June 2026</span>
@@ -60,8 +70,8 @@
         <p>PCB design · CAN · C++</p>
       </article>
 
-      <article data-skills="cad can wiring">
-        <img src="assets/portfolio/61.webp" alt="">
+      <article class="rose landscape" data-skills="cad can wiring">
+        <img src="assets/portfolio/61.webp" alt="Dashboard connections in RapidHarness">
         <p class="eyebrow">Northwestern Formula Racing</p>
         <h2><a href="projects/dashboard-harness.html">Power Distribution Engineer</a></h2>
         <span>September 2024 – June 2025</span>
