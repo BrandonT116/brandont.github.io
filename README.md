@@ -20,3 +20,5 @@ For example, use `assets/portfolio/board.webp` on a top-level page and
 filename to find every use. Keep the surrounding link or button intact.
 For a wide thumbnail, add `landscape` to the article's classes. Remove
 it for a single-column thumbnail.
+
+BorgWarner logo, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BorgWarner_Logo_Dark_Blue_%281%29.svg). The local fallback is an approximation.

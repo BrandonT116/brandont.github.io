@@ -143,13 +143,12 @@ main.case > .eyebrow { margin: 0 0 24px; }
   box-shadow: 0 6px 24px #261e2d20;
 }
 .employer + .employer { margin-top: 40px; }
-.organization, .role {
+.organization {
   display: grid;
   grid-template-columns: 20% minmax(0,1fr);
   gap: var(--pad);
   align-items: center;
 }
-.organization .zoom { padding: 12px; background: white; border-radius: 12px; }
 .organization img { height: clamp(52px, 7vw, 96px); object-fit: contain; }
 .role {
   position: relative;
@@ -168,15 +167,12 @@ main.case > .eyebrow { margin: 0 0 24px; }
   border-radius: 50%;
   background: currentColor;
 }
-.role > div { grid-column: 2; }
 .role h4 { margin: 0; font-size: clamp(23px, 2vw, 34px); line-height: 1.15; font-style: italic; }
 #experience p { font-style: italic; margin-top: 6px; color: inherit; }
 #experience li { color: inherit; margin-top: 8px; }
-.role img { border-radius: 12px; }
 @media (max-width: 760px) {
-  .organization, .role { display: block; }
+  .organization { display: block; }
   .organization .zoom { max-width: 170px; margin-bottom: 20px; }
-  .role .zoom { max-width: 260px; margin-bottom: 20px; }
   .role { font-size: 17px; }
   .organization h3 { font-size: clamp(24px, 6vw, 32px); }
 }
