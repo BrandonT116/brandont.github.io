@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Low Voltage Lead | Northwestern Formula Racing | Brandon Tendilla</title>
-  <link rel="stylesheet" href="../assets/css/style.css?v=8">
+  <link rel="stylesheet" href="../assets/css/style.css?v=9">
   <script defer src="../assets/navigation.js"></script>
+  <script defer src="../assets/viewer.js"></script>
 </head>
 <body id="top">
   <header>
@@ -33,7 +34,7 @@
     <h1>Low Voltage Lead</h1>
     <p>July 2026 – Present</p>
     <figure>
-        <a href="../assets/portfolio/31.webp"><img src="../assets/portfolio/31.webp" alt="Assembled control board"></a>
+        <button class="zoom" aria-haspopup="dialog"><img src="../assets/portfolio/31.webp" alt="Assembled control board"></button>
         <figcaption>Assembled control board</figcaption>
       </figure>
     <div class="story">
@@ -44,23 +45,28 @@
     </div>
     <div class="gallery">
       <figure>
-        <a href="../assets/portfolio/30.webp"><img src="../assets/portfolio/30.webp" alt="Low-voltage board with dual connectors"></a>
+        <button class="zoom" aria-haspopup="dialog"><img src="../assets/portfolio/30.webp" alt="Low-voltage board with dual connectors"></button>
         <figcaption>Low-voltage board with dual connectors</figcaption>
       </figure>
       <figure>
-        <a href="../assets/portfolio/32.webp"><img src="../assets/portfolio/32.webp" alt="Board layout and component placement"></a>
+        <button class="zoom" aria-haspopup="dialog"><img src="../assets/portfolio/32.webp" alt="Board layout and component placement"></button>
         <figcaption>Board layout and component placement</figcaption>
       </figure>
       <figure>
-        <a href="../assets/portfolio/20.webp"><img src="../assets/portfolio/20.webp" alt="Vehicle wiring harness diagram"></a>
+        <button class="zoom" aria-haspopup="dialog"><img src="../assets/portfolio/20.webp" alt="Vehicle wiring harness diagram"></button>
         <figcaption>Vehicle wiring harness diagram</figcaption>
       </figure>
     </div>
     <p><a href="../projects.html">Back to portfolio</a></p>
   </main>
   <footer>
-    <a href="../contact.html">Get in touch ↗</a>
-    <a href="#top">Back to top ↑</a>
+    <a class="top" href="#top" aria-label="Back to top" title="Back to top">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <path fill="currentColor" d="M24 0l5 12 12-5-5 12 12 5-12 5 5 12-12-5-5 12-5-12-12 5 5-12-12-5 12-5-5-12 12 5Z"/>
+        <path fill="none" stroke="var(--surface)" stroke-width="2" d="M24 32V16m-6 6 6-6 6 6"/>
+      </svg>
+    </a>
+    <a href="../contact.html">Contact me</a>
   </footer>
 </body>
 </html>

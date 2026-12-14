@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Portfolio | Brandon Tendilla</title>
-  <link rel="stylesheet" href="assets/css/style.css?v=8">
+  <link rel="stylesheet" href="assets/css/style.css?v=9">
   <script defer src="assets/navigation.js"></script>
+  <script defer src="assets/viewer.js"></script>
 </head>
 <body id="top">
   <header>
@@ -44,7 +45,7 @@
     <div class="grid">
 
       <article class="lavender landscape" data-skills="wiring simulation">
-        <img src="assets/portfolio/31.webp" alt="Assembled control board">
+        <button class="zoom" aria-haspopup="dialog"><img src="assets/portfolio/31.webp" alt="Assembled control board"></button>
         <p class="eyebrow">Northwestern Formula Racing</p>
         <h2><a href="projects/low-voltage-lead.html">Low Voltage Lead</a></h2>
         <span>July 2026 – Present</span>
@@ -53,7 +54,7 @@
       </article>
 
       <article class="blush" data-skills="pcb python">
-        <img src="assets/portfolio/41.webp" alt="Pressure sensing mainboard">
+        <button class="zoom" aria-haspopup="dialog"><img src="assets/portfolio/41.webp" alt="Pressure sensing mainboard"></button>
         <p class="eyebrow">VAK Embodied Systems Lab</p>
         <h2><a href="projects/cap-sensor.html">Electrical Engineer Intern</a></h2>
         <span>February 2025 – June 2026</span>
@@ -62,7 +63,7 @@
       </article>
 
       <article class="lilac" data-skills="pcb can cpp">
-        <img src="assets/portfolio/50.webp" alt="Board design in Altium">
+        <button class="zoom" aria-haspopup="dialog"><img src="assets/portfolio/50.webp" alt="Board design in Altium"></button>
         <p class="eyebrow">Northwestern Formula Racing</p>
         <h2><a href="projects/power-distribution.html">Low Voltage Engineer</a></h2>
         <span>July 2025 – June 2026</span>
@@ -71,7 +72,7 @@
       </article>
 
       <article class="rose landscape" data-skills="cad can wiring">
-        <img src="assets/portfolio/61.webp" alt="Dashboard connections in RapidHarness">
+        <button class="zoom" aria-haspopup="dialog"><img src="assets/portfolio/61.webp" alt="Dashboard connections in RapidHarness"></button>
         <p class="eyebrow">Northwestern Formula Racing</p>
         <h2><a href="projects/dashboard-harness.html">Power Distribution Engineer</a></h2>
         <span>September 2024 – June 2025</span>
@@ -81,8 +82,13 @@
     </div>
   </main>
   <footer>
-    <a href="contact.html">Get in touch ↗</a>
-    <a href="#top">Back to top ↑</a>
+    <a class="top" href="#top" aria-label="Back to top" title="Back to top">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <path fill="currentColor" d="M24 0l5 12 12-5-5 12 12 5-12 5 5 12-12-5-5 12-5-12-12 5 5-12-12-5 12-5-5-12 12 5Z"/>
+        <path fill="none" stroke="var(--surface)" stroke-width="2" d="M24 32V16m-6 6 6-6 6 6"/>
+      </svg>
+    </a>
+    <a href="contact.html">Contact me</a>
   </footer>
 </body>
 </html>

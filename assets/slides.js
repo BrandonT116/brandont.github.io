@@ -1,6 +1,6 @@
 const carousel = document.querySelector('.feature');
-const slides = carousel.querySelectorAll('a');
-const [previous, toggle, next] = carousel.querySelectorAll('button');
+const slides = carousel.querySelectorAll('.zoom');
+const [previous, toggle, next] = carousel.querySelectorAll('.controls button');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 let current = 0;
 let timer;
@@ -21,7 +21,10 @@ function play(enabled) {
 previous.onclick = () => { play(false); step(-1); };
 next.onclick = () => { play(false); step(1); };
 toggle.onclick = () => play(!timer);
-slides.forEach(link => link.onfocus = () => play(false));
+slides.forEach(slide => {
+  slide.addEventListener('focus', () => play(false));
+  slide.addEventListener('click', () => play(false));
+});
 reduced.addEventListener('change', () => play(!reduced.matches));
 carousel.querySelector('.controls').hidden = false;
 play(!reduced.matches);

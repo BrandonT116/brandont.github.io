@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Power Distribution Engineer | Northwestern Formula Racing | Brandon Tendilla</title>
-  <link rel="stylesheet" href="../assets/css/style.css?v=8">
+  <link rel="stylesheet" href="../assets/css/style.css?v=9">
   <script defer src="../assets/navigation.js"></script>
+  <script defer src="../assets/viewer.js"></script>
 </head>
 <body id="top">
   <header>
@@ -33,7 +34,7 @@
     <h1>Power Distribution Engineer</h1>
     <p>September 2024 – June 2025</p>
     <figure>
-        <a href="../assets/portfolio/61.webp"><img src="../assets/portfolio/61.webp" alt="Dashboard connections in RapidHarness"></a>
+        <button class="zoom" aria-haspopup="dialog"><img src="../assets/portfolio/61.webp" alt="Dashboard connections in RapidHarness"></button>
         <figcaption>Dashboard connections in RapidHarness</figcaption>
       </figure>
     <div class="story">
@@ -45,15 +46,20 @@
     </div>
     <div class="gallery">
       <figure>
-        <a href="../assets/portfolio/60.webp"><img src="../assets/portfolio/60.webp" alt="Power distribution board design"></a>
+        <button class="zoom" aria-haspopup="dialog"><img src="../assets/portfolio/60.webp" alt="Power distribution board design"></button>
         <figcaption>Power distribution board design</figcaption>
       </figure>
     </div>
     <p><a href="../projects.html">Back to portfolio</a></p>
   </main>
   <footer>
-    <a href="../contact.html">Get in touch ↗</a>
-    <a href="#top">Back to top ↑</a>
+    <a class="top" href="#top" aria-label="Back to top" title="Back to top">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <path fill="currentColor" d="M24 0l5 12 12-5-5 12 12 5-12 5 5 12-12-5-5 12-5-12-12 5 5-12-12-5 12-5-5-12 12 5Z"/>
+        <path fill="none" stroke="var(--surface)" stroke-width="2" d="M24 32V16m-6 6 6-6 6 6"/>
+      </svg>
+    </a>
+    <a href="../contact.html">Contact me</a>
   </footer>
 </body>
 </html>

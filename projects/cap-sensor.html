@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Electrical Engineer Intern | VAK Embodied Systems Lab | Brandon Tendilla</title>
-  <link rel="stylesheet" href="../assets/css/style.css?v=8">
+  <link rel="stylesheet" href="../assets/css/style.css?v=9">
   <script defer src="../assets/navigation.js"></script>
+  <script defer src="../assets/viewer.js"></script>
 </head>
 <body id="top">
   <header>
@@ -33,7 +34,7 @@
     <h1>Electrical Engineer Intern</h1>
     <p>February 2025 – June 2026</p>
     <figure>
-        <a href="../assets/portfolio/42.webp"><img src="../assets/portfolio/42.webp" alt="Knitted sensor structure and pressure map"></a>
+        <button class="zoom" aria-haspopup="dialog"><img src="../assets/portfolio/42.webp" alt="Knitted sensor structure and pressure map"></button>
         <figcaption>Knitted sensor structure and pressure map</figcaption>
       </figure>
     <div class="story">
@@ -46,19 +47,24 @@
     </div>
     <div class="gallery">
       <figure>
-        <a href="../assets/portfolio/41.webp"><img src="../assets/portfolio/41.webp" alt="Pressure sensing mainboard"></a>
+        <button class="zoom" aria-haspopup="dialog"><img src="../assets/portfolio/41.webp" alt="Pressure sensing mainboard"></button>
         <figcaption>Pressure sensing mainboard</figcaption>
       </figure>
       <figure>
-        <a href="../assets/portfolio/40.webp"><img src="../assets/portfolio/40.webp" alt="Flexible circuit connecting the knitted array to the mainboard"></a>
+        <button class="zoom" aria-haspopup="dialog"><img src="../assets/portfolio/40.webp" alt="Flexible circuit connecting the knitted array to the mainboard"></button>
         <figcaption>Flexible circuit connecting the knitted array to the mainboard</figcaption>
       </figure>
     </div>
     <p><a href="../projects.html">Back to portfolio</a></p>
   </main>
   <footer>
-    <a href="../contact.html">Get in touch ↗</a>
-    <a href="#top">Back to top ↑</a>
+    <a class="top" href="#top" aria-label="Back to top" title="Back to top">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <path fill="currentColor" d="M24 0l5 12 12-5-5 12 12 5-12 5 5 12-12-5-5 12-5-12-12 5 5-12-12-5 12-5-5-12 12 5Z"/>
+        <path fill="none" stroke="var(--surface)" stroke-width="2" d="M24 32V16m-6 6 6-6 6 6"/>
+      </svg>
+    </a>
+    <a href="../contact.html">Contact me</a>
   </footer>
 </body>
 </html>

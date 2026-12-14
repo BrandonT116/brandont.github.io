@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Low Voltage Engineer | Northwestern Formula Racing | Brandon Tendilla</title>
-  <link rel="stylesheet" href="../assets/css/style.css?v=8">
+  <link rel="stylesheet" href="../assets/css/style.css?v=9">
   <script defer src="../assets/navigation.js"></script>
+  <script defer src="../assets/viewer.js"></script>
 </head>
 <body id="top">
   <header>
@@ -33,7 +34,7 @@
     <h1>Low Voltage Engineer</h1>
     <p>July 2025 – June 2026</p>
     <figure>
-        <a href="../assets/portfolio/53.webp"><img src="../assets/portfolio/53.webp" alt="Assembled power distribution module"></a>
+        <button class="zoom" aria-haspopup="dialog"><img src="../assets/portfolio/53.webp" alt="Assembled power distribution module"></button>
         <figcaption>Assembled power distribution module</figcaption>
       </figure>
     <div class="story">
@@ -46,23 +47,28 @@
     </div>
     <div class="gallery">
       <figure>
-        <a href="../assets/portfolio/50.webp"><img src="../assets/portfolio/50.webp" alt="Board design in Altium"></a>
+        <button class="zoom" aria-haspopup="dialog"><img src="../assets/portfolio/50.webp" alt="Board design in Altium"></button>
         <figcaption>Board design in Altium</figcaption>
       </figure>
       <figure>
-        <a href="../assets/portfolio/51.webp"><img src="../assets/portfolio/51.webp" alt="Power distribution schematic"></a>
+        <button class="zoom" aria-haspopup="dialog"><img src="../assets/portfolio/51.webp" alt="Power distribution schematic"></button>
         <figcaption>Power distribution schematic</figcaption>
       </figure>
       <figure>
-        <a href="../assets/portfolio/52.webp"><img src="../assets/portfolio/52.webp" alt="PCB routing and copper layers"></a>
+        <button class="zoom" aria-haspopup="dialog"><img src="../assets/portfolio/52.webp" alt="PCB routing and copper layers"></button>
         <figcaption>PCB routing and copper layers</figcaption>
       </figure>
     </div>
     <p><a href="../projects.html">Back to portfolio</a></p>
   </main>
   <footer>
-    <a href="../contact.html">Get in touch ↗</a>
-    <a href="#top">Back to top ↑</a>
+    <a class="top" href="#top" aria-label="Back to top" title="Back to top">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <path fill="currentColor" d="M24 0l5 12 12-5-5 12 12 5-12 5 5 12-12-5-5 12-5-12-12 5 5-12-12-5 12-5-5-12 12 5Z"/>
+        <path fill="none" stroke="var(--surface)" stroke-width="2" d="M24 32V16m-6 6 6-6 6 6"/>
+      </svg>
+    </a>
+    <a href="../contact.html">Contact me</a>
   </footer>
 </body>
 </html>

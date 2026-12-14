@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About | Brandon Tendilla</title>
-  <link rel="stylesheet" href="assets/css/style.css?v=8">
+  <link rel="stylesheet" href="assets/css/style.css?v=9">
   <script defer src="assets/navigation.js"></script>
+  <script defer src="assets/viewer.js"></script>
 </head>
 <body id="top">
   <header>
@@ -30,7 +31,7 @@
   </header>
   <main class="about">
     <section class="bio">
-    <img class="portrait" src="assets/portfolio/10.webp" alt="Brandon Tendilla">
+    <button class="zoom portrait" aria-haspopup="dialog"><img src="assets/portfolio/10.webp" alt="Brandon Tendilla"></button>
     <h1>About</h1>
     <p>I study electrical engineering at Northwestern University. I design power electronics, custom circuit boards, and the firmware that runs on them.</p>
     <p>My work ranges from testing 850 V inverters to leading the low-voltage team for Northwestern’s Formula SAE car. I also build teaching boards to help new teammates learn circuit design and soldering.</p>
@@ -78,10 +79,15 @@
       </div>
     </section>
   </main>
-  <script src="assets/experience.js?v=8"></script>
+  <script src="assets/experience.js?v=9"></script>
   <footer>
-    <a href="contact.html">Get in touch ↗</a>
-    <a href="#top">Back to top ↑</a>
+    <a class="top" href="#top" aria-label="Back to top" title="Back to top">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <path fill="currentColor" d="M24 0l5 12 12-5-5 12 12 5-12 5 5 12-12-5-5 12-5-12-12 5 5-12-12-5 12-5-5-12 12 5Z"/>
+        <path fill="none" stroke="var(--surface)" stroke-width="2" d="M24 32V16m-6 6 6-6 6 6"/>
+      </svg>
+    </a>
+    <a href="contact.html">Contact me</a>
   </footer>
 </body>
 </html>
