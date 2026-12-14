@@ -109,7 +109,7 @@ main:not(.wide) h1 { margin-block: 24px; }
 .bio { padding-block: var(--space); display: flow-root; }
 .bio h2 { margin: 56px 0 24px; }
 .bio p { max-width: 62ch; }
-.portrait { float: right; width: min(36%, 460px); margin: 0 0 36px 6%; }
+.bio .portrait { float: right; width: min(36%, 460px); margin: 0 0 36px 6%; }
 #experience {
   display: grid;
   grid-template-columns: 38% 1fr;
@@ -225,7 +225,7 @@ html:has(.viewer[open]) { overflow: hidden; }
   .grid .landscape img { aspect-ratio: 2; }
   article { margin-bottom: 48px; }
   #experience h2 { position: static; margin-bottom: 32px; }
-  .portrait { width: 40%; }
+  .bio .portrait { width: 40%; }
   footer { flex-wrap: wrap; }
 }
 @media (max-width: 500px) {
